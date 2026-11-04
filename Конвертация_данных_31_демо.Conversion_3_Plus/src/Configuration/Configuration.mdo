@@ -32,7 +32,7 @@
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
   <vendor>@VErmakov</vendor>
-  <version>1.1.2</version>
+  <version>1.2.0</version>
   <defaultLanguage>Language.Русский</defaultLanguage>
   <compatibilityMode>8.3.24</compatibilityMode>
   <languages uuid="ebeae06c-8e81-453f-a2a4-1d47714a332d" extendedConfigurationObject="fa4b0c84-7a43-4ab6-ad87-b4d5483f4d2c">
